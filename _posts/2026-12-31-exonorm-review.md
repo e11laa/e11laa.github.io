@@ -7,9 +7,9 @@ author: "門脇綱生（猫街まろん）"
 note: "* 友人の門脇綱生氏にレコードをお贈りし、レビューをいただいたものです。"
 author_name: "門脇綱生／<wbr><span class=nb>Tsunaki Kadowaki</span><wbr><span class=nb>（猫街まろん）</span>"
 author_bio: |
-  1993年生まれ。鳥取県米子市出身／在住。『岩合光昭の世界ネコ歩き』を観ている。編著『ニューエイジ・ミュージック・ディスクガイド』（DU BOOKS）。選曲『Midnight in Tokyo Vol.4』（Studio Mule）。ディスクユニオンにてレコード・レーベル〈Sad Disco〉主宰／〈Siren for Charlotte〉共同主宰。
+  1993年生まれ。鳥取県米子市出身／在住。『岩合光昭の世界ネコ歩き』ファン。編著『ニューエイジ・ミュージック・ディスクガイド』（DU BOOKS／2020）。〈mule musiq〉和物部門〈Studio Mule〉にて、「日本のアンビエント歌謡」をテーマにした編集盤2LP作品『Midnight in Tokyo Vol.4』（2025）を選曲。diskunionにてレコード・レーベル〈Sad Disco〉をキュレーション。遠泳音楽（＝Angelic Post-Shoegaze）をコンセプトに掲げるレーベル〈Siren for Charlotte〉の共同主宰も務める。
 
-  モットーは、"健康第一" "程よく永く"。
+  モットーは、"健康第一"／"程よく永く"。
 author_links:
   - https://twitter.com/telepath_yukari
   - https://www.instagram.com/tsunaki_kadowaki
