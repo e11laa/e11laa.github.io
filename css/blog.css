@@ -58,5 +58,8 @@
  .sidenote{position:absolute;left:0;width:100%;font-size:12px;line-height:1.7;color:var(--ink-muted);border-top:1px solid var(--line);padding-top:var(--space-1);overflow-wrap:anywhere;word-break:normal}
  .sidenote b{font-family:var(--font-mono);font-weight:400;color:var(--ink);margin-right:var(--space-2)}
  .sidenote a{text-decoration:underline}
+ .sidenote.is-on{animation:sidenote-on 2s ease-out}
 }
+@keyframes sidenote-on{0%,60%{color:var(--ink);border-top-color:var(--ink)}}
+@media screen and (min-width:1024px){.has-sidenotes .footnotes{display:none}}
 @media print{.sidenotes{display:none!important}}
