@@ -1,7 +1,7 @@
 ---
 layout: blog
 ---
-<section class="sec" aria-labelledby="blog-h">
+<section class="sec" aria-labelledby="blog-h" lang="ja">
  <div class="sec-h"><h1 id="blog-h" class="display-lg">Blog</h1></div>
  {% assign years = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
  {% for y in years %}

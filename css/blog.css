@@ -25,7 +25,7 @@
 .post-body p{margin:0 0 1.25em}
 .post-body h2{font-size:44px;line-height:1.35;letter-spacing:-.01em;text-wrap:balance;font-weight:500;text-align:left;margin:3.5em 0 1.25em;padding-top:var(--space-3);border-top:1px solid var(--line-strong)}
 /* break headings only between phrases (<wbr>), also where auto-phrase is unsupported */
-.post-title,.post-body h2{word-break:keep-all;overflow-wrap:anywhere}
+.post .post-title,.post .post-body h2{word-break:keep-all;overflow-wrap:anywhere}
 .post-title .nb,.post-bio-name .nb{white-space:nowrap}
 .post-bio-name{word-break:keep-all}
 .post-body h2:first-child{border-top:0;margin-top:var(--space-5);padding-top:0}
