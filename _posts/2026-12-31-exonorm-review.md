@@ -17,6 +17,7 @@ author_links:
 date: 2026-12-31
 permalink: /blog/exonorm-review/
 cover: /images/works/jacket-exonorm-efd0c635.webp
+og_image: /images/og/exonorm-review.jpg
 listen: https://linkco.re/8gCd3fB0
 description: "elli mia『exonorm』のレビュー。門脇綱生(猫街まろん)による寄稿。"
 ---

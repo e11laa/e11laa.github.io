@@ -10,6 +10,15 @@
 <title>{% if page.layout == 'post' %}{{ page.title | escape }} | {% endif %}Blog | elli mia</title>
 <meta name="description" content="{{ page.description | default: 'elli miaのブログ' | escape }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
+{% capture og_title %}{% if page.layout == 'post' %}{{ page.title }}{% else %}Blog | elli mia{% endif %}{% endcapture %}<meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+<meta property="og:site_name" content="elli mia">
+<meta property="og:title" content="{{ og_title | strip | escape }}">
+<meta property="og:description" content="{{ page.description | default: 'elli miaのブログ' | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ page.og_image | default: '/images/exonorm-jacket.webp' | absolute_url }}">
+<meta property="og:image:alt" content="{{ page.subject | default: 'exonorm cover art' | escape }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@e11laa">
 <link rel="alternate" type="application/atom+xml" title="elli mia" href="/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
