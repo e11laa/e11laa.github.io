@@ -1,0 +1,5 @@
+title: elli mia
+url: https://ellimia.net
+timezone: Asia/Tokyo
+plugins:
+  - jekyll-feed

@@ -1,0 +1,23 @@
+---
+layout: blog
+---
+<article class="post">
+ <header class="post-h">
+  <p class="data muted"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%Y.%m.%d' }}</time></p>
+  {% if page.subject %}<p class="post-subject">{{ page.subject }}</p>{% endif %}
+  <h1 class="post-title">{{ page.title_html | default: page.title }}</h1>
+  {% if page.author %}<p class="post-by">by {{ page.author }}</p>{% endif %}
+  {% if page.cover %}<div class="post-cover"><img src="{{ page.cover }}" alt="{{ page.subject | escape }} ジャケット" width="96" height="96">{% if page.listen %}<a class="lnk label" href="{{ page.listen }}" target="_blank" rel="noopener noreferrer">All Platforms ↗</a>{% endif %}</div>{% endif %}
+ </header>
+ {% if page.note %}<p class="post-note body">{{ page.note }}</p>{% endif %}
+ <div class="post-body body">
+{{ content }}
+ </div>
+ {% if page.author_bio %}<aside class="post-bio" aria-labelledby="bio-h">
+  <p class="label muted">Writer</p>
+  <h2 id="bio-h" class="post-bio-name">{{ page.author_name | default: page.author }}</h2>
+  <p class="body">{{ page.author_bio | strip | newline_to_br }}</p>
+  {% if page.author_links %}<ul class="post-bio-links" role="list">{% for l in page.author_links %}<li><a class="lnk" href="{{ l }}" target="_blank" rel="noopener noreferrer">{{ l }}</a></li>{% endfor %}</ul>{% endif %}
+ </aside>{% endif %}
+ <p class="post-back"><a class="lnk label" href="/blog/">← Blog</a></p>
+</article>

@@ -1,0 +1,20 @@
+---
+layout: blog
+---
+<section class="sec" aria-labelledby="blog-h">
+ <div class="sec-h"><h1 id="blog-h" class="display-lg">Blog</h1></div>
+ {% assign years = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
+ {% for y in years %}
+ <div class="bl-year">
+  <h2 class="bl-y">{{ y.name }}</h2>
+  <ol class="bl" role="list">
+   {% for post in y.items %}
+   <li><a href="{{ post.url }}">
+    <time class="data muted" datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%m.%d' }}</time>
+    <span class="bl-t"><span class="bl-title">{{ post.title }}</span>{% if post.subject %}<span class="bl-sub muted">{{ post.subject }}{% if post.author %}　by {{ post.author }}{% endif %}</span>{% endif %}</span>
+   </a></li>
+   {% endfor %}
+  </ol>
+ </div>
+ {% endfor %}
+</section>

@@ -1,0 +1,74 @@
+/* header: 5 items */
+.hd .nv{grid-template-columns:repeat(5,minmax(0,1fr))}
+/* phones: three short labels, then two long ones */
+@media(max-width:719px){
+ .hd .nv{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .hd .nv li:nth-child(n){grid-column:span 2;border-left:1px solid var(--line);border-top:0}
+ .hd .nv li:nth-child(n+4){grid-column:span 3;border-top:1px solid var(--line)}
+ .hd .nv li:nth-child(1),.hd .nv li:nth-child(4){border-left:0}
+ .hd .nv li:nth-child(n) a{padding-left:var(--space-2)}
+ .hd .nv li:nth-child(1) a,.hd .nv li:nth-child(4) a{padding-left:0}
+}
+
+/* list */
+.bl-year{display:grid;gap:var(--space-3);padding-top:var(--space-4)}
+.bl-y{font-size:48px;line-height:52px;font-weight:500;letter-spacing:-.02em}
+.bl li{border-bottom:1px solid var(--line)}
+.bl a{display:grid;grid-template-columns:56px 1fr;gap:var(--space-3);align-items:baseline;padding:var(--space-3) 0}
+.bl-t{display:grid;gap:var(--space-1)}
+.bl-title{font-size:20px;line-height:30px;font-weight:500}
+.bl-sub{font-size:12px;line-height:20px}
+.bl a:hover .bl-title{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.25em}
+@media(min-width:720px){.bl-year{grid-template-columns:240px 1fr}}
+
+/* article: one column of 36 full-width characters */
+.post{--measure:613px;padding-top:var(--space-5)}
+.post-h,.post-note,.post-body,.post-bio,.post-back{max-width:var(--measure)}
+.post-h{border-bottom:3px solid var(--ink);padding-bottom:var(--space-4)}
+.post-subject{margin-top:var(--space-4);font-size:14px;line-height:24px}
+.post-title{margin-top:var(--space-2);font-size:56px;line-height:1.3;font-weight:500;text-wrap:balance}
+.post-by{margin-top:var(--space-3);font-size:14px}
+.post-cover{display:flex;align-items:center;gap:var(--space-3);margin-top:var(--space-4)}
+.post-cover img{display:block;border:1px solid var(--line-strong)}
+@media(max-width:719px){.post-title{font-size:clamp(28px,9vw,38px)}}
+
+.post-body.body{font-size:16.5px;line-height:2;word-break:normal;line-break:strict;overflow-wrap:anywhere;text-align:justify;text-wrap:pretty}
+@media(max-width:719px){.post-body.body{text-align:left}}
+.post-body p{margin:0 0 1.25em}
+.post-body h2{font-size:44px;line-height:1.35;letter-spacing:-.01em;text-wrap:balance;font-weight:500;text-align:left;margin:3.5em 0 1.25em;padding-top:var(--space-3);border-top:1px solid var(--line-strong)}
+/* break headings only between phrases (<wbr>), also where auto-phrase is unsupported */
+.post-title,.post-body h2{word-break:keep-all;overflow-wrap:anywhere}
+.post-title .nb,.post-bio-name .nb{white-space:nowrap}
+.post-bio-name{word-break:keep-all}
+.post-body h2:first-child{border-top:0;margin-top:var(--space-5);padding-top:0}
+@media(max-width:719px){.post-body h2{font-size:clamp(23px,7vw,28px)}}
+.post-body .lyric{margin:2em 0;padding-left:2em;text-align:left}
+.post-body .lyric p{margin:0}
+.post-body a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.25em}
+
+/* footnotes */
+.post-body sup{line-height:0;font-size:.62em;margin-left:.1em}
+.post-body a.footnote{text-decoration:none;color:var(--ink-muted);padding:0 .1em;font-family:var(--font-mono)}
+.footnotes{margin-top:var(--space-6);border-top:3px solid var(--ink);padding-top:var(--space-3);font-size:13px;line-height:1.8;text-align:left}
+.footnotes ol{list-style:decimal;padding-left:2em;margin:0}
+.footnotes li{margin-bottom:var(--space-2)}
+.footnotes p{margin:0}
+.post-note.body{margin-top:var(--space-4);font-size:16.5px;line-height:2;word-break:normal}
+.post-bio{margin-top:var(--space-6);border-top:3px solid var(--ink);padding-top:var(--space-4)}
+.post-bio-name{margin-top:var(--space-2);font-size:20px;line-height:30px;font-weight:500}
+.post-bio .body{margin-top:var(--space-3);line-height:1.9}
+.post-bio-links{display:grid;justify-items:start;gap:var(--space-1);margin-top:var(--space-4);font-size:13px;line-height:20px}
+.post-bio-links a{overflow-wrap:anywhere}
+.post-back{margin-top:var(--space-5)}
+
+/* wide screens: notes sit beside the line that cites them */
+.sidenotes{display:none}
+@media(min-width:1024px){
+ .post{position:relative}
+ .post-h,.post-note,.post-body,.post-bio,.post-back{max-width:min(var(--measure),calc(100% - 320px))}
+ .has-sidenotes .sidenotes{display:block;position:absolute;top:0;left:min(661px,calc(100% - 272px));width:min(300px,100% - 661px);min-width:272px}
+ .sidenote{position:absolute;left:0;width:100%;font-size:12px;line-height:1.7;color:var(--ink-muted);border-top:1px solid var(--line);padding-top:var(--space-1);overflow-wrap:anywhere;word-break:normal}
+ .sidenote b{font-family:var(--font-mono);font-weight:400;color:var(--ink);margin-right:var(--space-2)}
+ .sidenote a{text-decoration:underline}
+}
+@media print{.sidenotes{display:none!important}}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja" data-theme="dark" data-st="on" data-tl="B" data-lk="B" data-pv="A" data-wl="B" data-ix="stair" data-dc="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0f0f0f" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f2f2f2" media="(prefers-color-scheme: light)">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<title>{% if page.layout == 'post' %}{{ page.title | escape }} | {% endif %}Blog | elli mia</title>
+<meta name="description" content="{{ page.description | default: 'elli miaのブログ' | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="alternate" type="application/atom+xml" title="elli mia" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;500&family=IBM+Plex+Mono:wght@400&family=Zen+Kaku+Gothic+Antique:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=BIZ+UDPGothic:wght@400;700&family=Special+Elite&display=swap">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/blog.css">
+</head>
+<body data-page="blog">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="sg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="64"><stop offset="0" style="stop-color:var(--silver-1)"/><stop offset=".34" style="stop-color:var(--silver-2)"/><stop offset=".52" style="stop-color:var(--silver-3)"/><stop offset=".76" style="stop-color:var(--silver-4)"/><stop offset="1" style="stop-color:var(--silver-5)"/></linearGradient>
+<filter id="f3" x="-50%" y="-50%" width="200%" height="200%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".42" numOctaves="3" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3" xChannelSelector="R" yChannelSelector="G" result="d"/><feComponentTransfer in="d" result="core"><feFuncA type="linear" slope="1.35" intercept="-.05"/></feComponentTransfer><feGaussianBlur in="SourceAlpha" stdDeviation=".5" result="wb"/><feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="2" seed="19" result="n3"/><feDisplacementMap in="wb" in2="n3" scale="4" xChannelSelector="G" yChannelSelector="B" result="wd"/><feComponentTransfer in="wd" result="spots"><feFuncA type="linear" slope="8" intercept="-3.9"/></feComponentTransfer><feTurbulence type="fractalNoise" baseFrequency="1.2" numOctaves="1" seed="3" result="n2"/><feColorMatrix in="n2" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 3.4 -1.3" result="m"/><feComposite in="spots" in2="m" operator="in" result="sp2"/><feFlood flood-color="#b9b9b9" result="fl"/><feComposite in="fl" in2="sp2" operator="in" result="ink"/><feMerge><feMergeNode in="ink"/><feMergeNode in="core"/></feMerge></filter>
+<filter id="f2" x="-8%" y="-8%" width="116%" height="116%"><feGaussianBlur in="SourceGraphic" stdDeviation=".7" result="b"/><feTurbulence type="fractalNoise" baseFrequency=".07" numOctaves="3" seed="5" result="n"/><feDisplacementMap in="b" in2="n" scale="4" result="d"/><feComponentTransfer><feFuncA type="discrete" tableValues="0 1 1 1"/></feComponentTransfer></filter>
+</defs></svg>
+<a class="skip label" href="#main">Skip to main content</a>
+<header class="hd" role="banner"><div class="page hd-in">
+ <a class="home label" href="/" data-go="index">elli mia(トップへ)</a>
+ <button id="menu" type="button" hidden aria-hidden="true"></button>
+ <div class="hd-row"><div class="deco" aria-hidden="true"></div></div>
+ <nav aria-label="メインナビゲーション"><ul class="nv" id="nv" role="list"><li><a class="label" href="/#about" data-go="about"><span class="num label muted" aria-hidden="true">1.1</span><span class="t">About</span></a></li><li><a class="label" href="/portfolio.html" data-go="works"><span class="num label muted" aria-hidden="true">1.2</span><span class="t">Works</span></a></li><li><a class="label" href="/blog/" data-go="blog" aria-current="page"><span class="num label muted" aria-hidden="true">1.3</span><span class="t">Blog</span></a></li><li><a class="label" href="/commission.html" data-go="commission"><span class="num label muted" aria-hidden="true">1.4</span><span class="t">Commission</span></a></li><li><a class="label" href="/#contact" data-go="contact"><span class="num label muted" aria-hidden="true">1.5</span><span class="t">Contact</span></a></li></ul></nav>
+</div></header>
+<div class="dec dband dstrip" aria-hidden="true" style="--h:40px;--mi:var(--m-bin_v-i);--mr:var(--m-bin_v-r);--mw:1017px;--mh:333px;--py:4%"><div class="dm"><div class="l i"></div><div class="l r"></div></div><div class="dc"><span class="pl c-ink rough" style="left:calc(100% - 40px);top:calc(50% - 9px);transform:rotate(-3deg);opacity:1;width:18px;height:auto;filter:url(#f3);"><svg class="stp" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><path d="M9.0 32.0L55.0 32.0M20.5 12.1L43.5 51.9M43.5 12.1L20.5 51.9" stroke-width="5" stroke-linecap="butt" fill="none"/></svg></span><span class="pl c-ink rough" style="left:calc(100% - 18px);top:calc(50% - 9px);transform:rotate(2deg);opacity:1;width:18px;height:auto;filter:url(#f3);"><svg class="stp" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><path d="M9.0 32.0L55.0 32.0M20.5 12.1L43.5 51.9M43.5 12.1L20.5 51.9" stroke-width="5" stroke-linecap="butt" fill="none"/></svg></span></div></div>
+<main id="main" class="page">
+{{ content }}
+</main>
+<footer class="ft page"><p class="label muted">© 2026 elli mia. All rights reserved.</p><div class="ctl"><button class="btn label" id="th" type="button">Theme: dark</button><button class="btn label" type="button" aria-label="Switch to English">EN</button></div></footer>
+<script src="/js/main.js"></script>
+<script src="/js/blog.js"></script>
+</body>
+</html>
