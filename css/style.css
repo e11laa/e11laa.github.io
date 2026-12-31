@@ -345,3 +345,6 @@ html[data-dc=off] .dm-mk{display:none}
 @media(max-width:719px){.dec.dhero{--h:210px!important}.dec .pl.hm{display:none}.dec.dfoot{--h:140px!important}}
 .mail[data-on=true] .done{display:none}.mail[data-copied=true] .done{display:inline}:root[lang=en] .meta>div{grid-template-columns:96px 1fr}.intro-dl dt .wx{display:block;white-space:normal;max-width:calc(200px / 1.06)}.mail .addr a{color:inherit;text-decoration:underline;text-underline-offset:.2em}.nt{display:flex;flex-direction:column;gap:var(--space-1);padding:var(--space-2) var(--space-3);background:var(--surface-raised);border:1px solid var(--line-strong);color:var(--ink)}.nt p{margin:0;max-width:62ch}
 #c_tp,#c_gap,#c_ps,#c_pf,#c_bk,#c_bi{display:none!important}
+/* header: Blog follows the numbered items, without a number */
+.hd .nv{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:719px){.hd .nv{grid-template-columns:repeat(2,minmax(0,1fr))}.hd .nv li:nth-child(5){grid-column:1/-1}.hd .nv li:nth-child(5) .num{display:none}}
